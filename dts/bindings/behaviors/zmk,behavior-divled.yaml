@@ -1,0 +1,10 @@
+description: Divoolej's LED Behavior
+
+compatible: "zmk,behavior-divled"
+
+include: one_param.yaml
+
+properties:
+  gpios:
+    type: phandle-array
+    required: true
